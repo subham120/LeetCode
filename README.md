@@ -213,6 +213,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3226-number-of-bit-changes-to-make-two-integers-equal](https://github.com/subham120/LeetCode/tree/master/3226-number-of-bit-changes-to-make-two-integers-equal) |
 | [3674-minimum-operations-to-equalize-array](https://github.com/subham120/LeetCode/tree/master/3674-minimum-operations-to-equalize-array) |
 | [3827-count-monobit-integers](https://github.com/subham120/LeetCode/tree/master/3827-count-monobit-integers) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/subham120/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Math
 |  |
 | ------- |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3827-count-monobit-integers](https://github.com/subham120/LeetCode/tree/master/3827-count-monobit-integers) |
 | [3833-count-dominant-indices](https://github.com/subham120/LeetCode/tree/master/3833-count-dominant-indices) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/subham120/LeetCode/tree/master/3880-minimum-absolute-difference-between-two-values) |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/subham120/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 ## Greedy
 |  |
 | ------- |
@@ -339,4 +341,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/subham120/LeetCode/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## Dynamic Programming
+|  |
+| ------- |
+| [3954-sum-of-compatible-numbers-in-range-i](https://github.com/subham120/LeetCode/tree/master/3954-sum-of-compatible-numbers-in-range-i) |
 <!---LeetCode Topics End-->
