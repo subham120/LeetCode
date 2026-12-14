@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3561-resulting-string-after-adjacent-removals](https://github.com/subham120/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3798-largest-even-number](https://github.com/subham120/LeetCode/tree/master/3798-largest-even-number) |
 | [3803-count-residue-prefixes](https://github.com/subham120/LeetCode/tree/master/3803-count-residue-prefixes) |
+| [3813-vowel-consonant-score](https://github.com/subham120/LeetCode/tree/master/3813-vowel-consonant-score) |
 | [3856-trim-trailing-vowels](https://github.com/subham120/LeetCode/tree/master/3856-trim-trailing-vowels) |
 | [3884-first-matching-character-from-both-ends](https://github.com/subham120/LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/subham120/LeetCode/tree/master/3992-rearrange-string-to-avoid-character-pair) |
@@ -220,6 +221,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3498-reverse-degree-of-a-string](https://github.com/subham120/LeetCode/tree/master/3498-reverse-degree-of-a-string) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/subham120/LeetCode/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3726-remove-zeros-in-decimal-representation](https://github.com/subham120/LeetCode/tree/master/3726-remove-zeros-in-decimal-representation) |
+| [3813-vowel-consonant-score](https://github.com/subham120/LeetCode/tree/master/3813-vowel-consonant-score) |
 ## Bit Manipulation
 |  |
 | ------- |
